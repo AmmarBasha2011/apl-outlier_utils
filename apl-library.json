@@ -2,7 +2,7 @@
   "name": "outlier_utils",
   "package": "outlier-utils",
   "version": "1.0.0",
-  "title": "مكتبة outlier_utils — مكتبة outliers للغة APL للغة APL",
+  "title": "مكتبة outlier_utils للغة APL",
   "description": "مكتبة outliers للغة APL. كلمات عربية للغة APL تلف حزمة outliers.",
   "entry": "outlier_utils_funcs.py",
   "license": "PSF-2.0",
