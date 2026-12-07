@@ -1,0 +1,20 @@
+{
+  "name": "outlier_utils",
+  "package": "outlier-utils",
+  "version": "1.0.0",
+  "title": "مكتبة outlier_utils — مكتبة outliers للغة APL للغة APL",
+  "description": "مكتبة outliers للغة APL. كلمات عربية للغة APL تلف حزمة outliers.",
+  "entry": "outlier_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "outlier-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "outlier_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-outlier_utils"
+}
